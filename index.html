@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exclusive Journeys | Trev Voyage</title>
+  <meta name="description" content="Trev Voyage — perjalanan eksklusif, destinasi pilihan, paket wisata privat, dan pengalaman liburan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@300;400;500&family=Stack+Sans+Headline:wght@200;300;400;500;600;700&family=Stack+Sans+Text:wght@300&family=Italianno:wght@400&family=Zen+Old+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=2400&q=80" fetchpriority="high" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Plane icon used in several places -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="plane" viewBox="0 0 24 24">
+      <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+    </symbol>
+  </svg>
+
+  <!-- ================= INTRO ================= -->
+  <div class="intro" id="intro" aria-hidden="true">
+   <div class="intro__curtain">
+    <div class="intro__bg"></div>
+
+    <svg class="intro__sky" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <mask id="trailMask" maskUnits="userSpaceOnUse">
+          <path id="trailMaskPath" d="M-80,760 C220,720 360,520 560,560 C780,604 760,820 620,800 C470,778 520,470 760,380 C980,298 1180,360 1520,120" fill="none" stroke="#fff" stroke-width="8" />
+        </mask>
+      </defs>
+      <path id="flightPath" class="intro__trail" mask="url(#trailMask)" d="M-80,760 C220,720 360,520 560,560 C780,604 760,820 620,800 C470,778 520,470 760,380 C980,298 1180,360 1520,120" />
+      <g id="introPlane" class="intro__plane">
+        <use href="#plane" width="54" height="54" />
+      </g>
+    </svg>
+
+    <div class="intro__brand">
+      <span class="intro__script">Trev</span>
+      <span class="intro__sub">Exclusive Journeys</span>
+    </div>
+    <div class="intro__count"><span id="introCount">00</span><small>%</small></div>
+    <div class="intro__loc">Departing — Jakarta</div>
+   </div>
+
+  </div>
+
+  <!-- ================= UI ================= -->
+  <div class="cursor" id="cursor"><span class="cursor__label" id="cursorLabel"></span></div>
+
+  <div class="progress" aria-hidden="true">
+    <span class="progress__line"><i id="progressFill"></i></span>
+    <svg class="progress__plane" id="progressPlane"><use href="#plane" /></svg>
+  </div>
+
+  <nav class="nav" id="nav">
+    <a href="#top" class="nav__logo">TREV<span>VOYAGE</span></a>
+    <ul class="nav__list">
+      <li><a href="#message">MESSAGE</a></li>
+      <li><a href="#destinations">DESTINATIONS</a></li>
+      <li><a href="#packages">PACKAGES</a></li>
+      <li><a href="#experiences">EXPERIENCES</a></li>
+      <li><a href="#enquiry" class="nav__cta">YOUR JOURNEY</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu"><span></span><span></span></button>
+  </nav>
+
+  <div class="menu" id="menu">
+    <ul>
+      <li><a href="#message">Message</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#experiences">Experiences</a></li>
+      <li><a href="#enquiry">Your Journey</a></li>
+    </ul>
+    <button class="menu__close" id="menuClose">CLOSE</button>
+  </div>
+
+  <main id="top">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <img fetchpriority="high" decoding="async" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=2400&q=80" alt="Villa di atas laut Maldives" />
+      </div>
+
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Explore · Escape · Experience ·&nbsp;</span><span>Explore · Escape · Experience ·&nbsp;</span>
+        </div>
+      </div>
+
+      <div class="hero__inner">
+        <h1 class="hero__title">
+          <span class="hero__word">Exclusive</span>
+          <span class="hero__word hero__word--light">Journeys</span>
+        </h1>
+        <p class="hero__script">Trev Voyage</p>
+      </div>
+
+      <div class="hero__foot">
+        <span class="hero__coord">04°10′N — 73°30′E</span>
+        <a href="#message" class="hero__scroll"><span>Scroll</span><i></i></a>
+        <span class="hero__coord">Maldives</span>
+      </div>
+    </section>
+
+    <!-- ================= MESSAGE ================= -->
+    <section class="message" id="message">
+      <div class="bigtext" aria-hidden="true"><span data-bigx="-30">Since 2014</span></div>
+      <div class="container message__grid">
+        <figure class="message__img clip-reveal">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1200&q=80" alt="Kuil di Kyoto" />
+        </figure>
+        <div class="message__text">
+          <p class="label" data-letters>Message</p>
+          <h2 class="heading" data-lines>Journeys measured in moments, not miles.</h2>
+          <p class="mincho fade-up">Perjalanan privat yang dirancang personal — Anda cukup hadir dan menikmati.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= THEME (pinned) ================= -->
+    <section class="theme" id="theme">
+      <div class="theme__bg"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=2400&q=80" alt="" /></div>
+      <div class="theme__inner">
+        <p class="label label--light" data-letters>Journey Theme</p>
+        <div class="theme__words">
+          <p class="theme__word"><span>Good</span> places</p>
+          <p class="theme__word"><span>Good</span> stays</p>
+          <p class="theme__word"><span>Good</span> stories</p>
+        </div>
+        <div class="theme__count"><span id="themeNum">01</span> / 03</div>
+      </div>
+    </section>
+
+    <!-- ================= DESTINATIONS (horizontal) ================= -->
+    <section class="destinations" id="destinations">
+      <div class="dest-pin">
+        <div class="dest-bg" aria-hidden="true">Destinations</div>
+        <div class="dest-track">
+          <div class="dest-intro">
+            <p class="label" data-letters>Destinations</p>
+            <h2 class="heading">Where<br />we take<br /><em>you</em></h2>
+            <p class="dest-hint"><svg><use href="#plane" /></svg> Scroll</p>
+          </div>
+
+          <article class="dest" data-cursor="Explore">
+            <figure class="dest__img"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1600&q=80" alt="Bali" /></figure>
+            <div class="dest__info">
+              <span class="dest__num">01</span>
+              <p class="dest__region">Indonesia</p>
+              <h3 class="dest__name">Bali <em>&amp;</em> Sumba</h3>
+              <p class="dest__meta">Apr — Okt · Clifftop villa</p>
+            </div>
+          </article>
+
+          <article class="dest" data-cursor="Explore">
+            <figure class="dest__img"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=1600&q=80" alt="Santorini" /></figure>
+            <div class="dest__info">
+              <span class="dest__num">02</span>
+              <p class="dest__region">Greece</p>
+              <h3 class="dest__name">Santorini</h3>
+              <p class="dest__meta">Mei — Sep · Cave suite</p>
+            </div>
+          </article>
+
+          <article class="dest" data-cursor="Explore">
+            <figure class="dest__img"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1528164344705-47542687000d?w=1600&q=80" alt="Kyoto" /></figure>
+            <div class="dest__info">
+              <span class="dest__num">03</span>
+              <p class="dest__region">Japan</p>
+              <h3 class="dest__name">Kyoto <em>&amp;</em> Hakone</h3>
+              <p class="dest__meta">Mar — Apr · Private ryokan</p>
+            </div>
+          </article>
+
+          <article class="dest" data-cursor="Explore">
+            <figure class="dest__img"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1600&q=80" alt="Paris" /></figure>
+            <div class="dest__info">
+              <span class="dest__num">04</span>
+              <p class="dest__region">France</p>
+              <h3 class="dest__name">Paris</h3>
+              <p class="dest__meta">Apr — Jun · Haussmann suite</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PACKAGES ================= -->
+    <section class="packages" id="packages">
+      <div class="container">
+        <div class="sec-head">
+          <p class="label" data-letters>Packages</p>
+          <h2 class="heading" data-lines>Travel Packages</h2>
+        </div>
+
+        <div class="pkg-table">
+          <a href="#enquiry" class="pkg" data-img="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&q=80">
+            <span class="pkg__dur">5D4N</span>
+            <h3 class="pkg__name">Island Retreat</h3>
+            <span class="pkg__place">Bali</span>
+            <span class="pkg__price">IDR 38.5jt</span>
+            <span class="pkg__arrow">→</span>
+          </a>
+          <a href="#enquiry" class="pkg" data-img="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&q=80">
+            <span class="pkg__dur">7D6N</span>
+            <h3 class="pkg__name">Aegean Romance</h3>
+            <span class="pkg__place">Santorini</span>
+            <span class="pkg__price">IDR 96jt</span>
+            <span class="pkg__arrow">→</span>
+          </a>
+          <a href="#enquiry" class="pkg" data-img="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=800&q=80">
+            <span class="pkg__dur">8D7N</span>
+            <h3 class="pkg__name">Quiet Japan</h3>
+            <span class="pkg__place">Kyoto</span>
+            <span class="pkg__price">IDR 82jt</span>
+            <span class="pkg__arrow">→</span>
+          </a>
+          <a href="#enquiry" class="pkg" data-img="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80">
+            <span class="pkg__dur">6D5N</span>
+            <h3 class="pkg__name">Overwater Escape</h3>
+            <span class="pkg__place">Maldives</span>
+            <span class="pkg__price">IDR 120jt</span>
+            <span class="pkg__arrow">→</span>
+          </a>
+          <a href="#enquiry" class="pkg" data-img="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80">
+            <span class="pkg__dur">Tailor</span>
+            <h3 class="pkg__name">Bespoke Journey</h3>
+            <span class="pkg__place">Anywhere</span>
+            <span class="pkg__price">On request</span>
+            <span class="pkg__arrow">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="pkg-float" id="pkgFloat"><img loading="lazy" decoding="async" src="" alt="" /></div>
+    </section>
+
+    <!-- ================= EXPERIENCES ================= -->
+    <section class="experiences" id="experiences">
+      <div class="velo" aria-hidden="true">
+        <div class="velo__track">
+          <span>Moments <em>not</em> itineraries <svg><use href="#plane" /></svg></span>
+          <span>Moments <em>not</em> itineraries <svg><use href="#plane" /></svg></span>
+          <span>Moments <em>not</em> itineraries <svg><use href="#plane" /></svg></span>
+        </div>
+      </div>
+
+      <div class="container">
+        <p class="label" data-letters>Experiences</p>
+        <div class="exp-grid">
+          <figure class="exp exp--a" data-speed="-60" data-cursor="View">
+            <div class="exp__img clip-reveal"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80" alt="Infinity pool" /></div>
+            <figcaption>Private pool mornings</figcaption>
+          </figure>
+          <figure class="exp exp--b" data-speed="80" data-cursor="View">
+            <div class="exp__img clip-reveal"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1528127269322-539801943592?w=1200&q=80" alt="Ha Long Bay" /></div>
+            <figcaption>Cruise through the bay</figcaption>
+          </figure>
+          <figure class="exp exp--c" data-speed="-30" data-cursor="View">
+            <div class="exp__img clip-reveal"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&q=80" alt="Menyelam" /></div>
+            <figcaption>Deep blue diving</figcaption>
+          </figure>
+          <figure class="exp exp--d" data-speed="50" data-cursor="View">
+            <div class="exp__img clip-reveal"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&q=80" alt="Danau" /></div>
+            <figcaption>Alpine lake escape</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ENQUIRY ================= -->
+    <section class="enquiry" id="enquiry">
+      <div class="container container--narrow">
+        <div class="sec-head sec-head--center">
+          <p class="label" data-letters>Your Journey</p>
+          <h2 class="heading" data-lines>Plan with us</h2>
+        </div>
+
+        <form class="form fade-up" id="form" novalidate>
+          <div class="choice">
+            <label><input type="radio" name="type" value="couple" /><span>Couple</span></label>
+            <label><input type="radio" name="type" value="family" /><span>Family</span></label>
+            <label><input type="radio" name="type" value="solo" /><span>Solo</span></label>
+          </div>
+          <div class="field">
+            <select id="pkg" name="pkg" required>
+              <option value="">Package</option>
+              <option>Island Retreat — Bali</option>
+              <option>Aegean Romance — Santorini</option>
+              <option>Quiet Japan — Kyoto</option>
+              <option>Overwater Escape — Maldives</option>
+              <option>Bespoke Journey</option>
+            </select>
+          </div>
+          <div class="form__2col">
+            <div class="field"><input id="name" name="name" type="text" placeholder="Name" required /></div>
+            <div class="field"><input id="email" name="email" type="email" placeholder="Email" required /></div>
+          </div>
+          <button type="submit" class="btn" id="submitBtn">
+            <span class="btn__text">Send Enquiry</span>
+            <svg class="btn__plane"><use href="#plane" /></svg>
+          </button>
+          <p class="form__status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= THANKS ================= -->
+    <section class="thanks" id="thanks">
+      <div class="thanks__frame">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=2400&q=80" alt="Pantai tropis" />
+      </div>
+      <svg class="thanks__sky" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path id="thanksPath" class="thanks__trail" d="M-100,700 C300,640 500,300 820,360 C1100,412 1200,200 1560,140" />
+        <g id="thanksPlane" class="thanks__plane"><use href="#plane" width="44" height="44" /></g>
+      </svg>
+      <div class="thanks__inner">
+        <p class="thanks__script">Thank you</p>
+        <p class="label label--light" data-letters>See you on board</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <ul class="footer__nav">
+      <li><a href="#message">MESSAGE</a></li>
+      <li><a href="#destinations">DESTINATIONS</a></li>
+      <li><a href="#packages">PACKAGES</a></li>
+      <li><a href="#experiences">EXPERIENCES</a></li>
+      <li><a href="#enquiry">YOUR JOURNEY</a></li>
+    </ul>
+    <p class="footer__logo">Trev Voyage</p>
+    <p class="footer__copy">© All Rights Reserved. Trev Voyage</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
